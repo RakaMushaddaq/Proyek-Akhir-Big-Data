@@ -1,3 +1,13 @@
 NPM    : 2505060072
 SEED   : 60072
 VARIAN : 2
+
+=== RIWAYAT GIT ===
+8184328 Sesuaikan nama lengkap berkas
+d1b76c3 Lengkapi Sel Markdown Tujuan dan Interpretasi
+0d5b069 Selesai Tahap 8: Integrasi Batch Streaming, Optimasi Sumber Daya, dan Penutup
+b4f3695 Selesai Tahap 7: Machine Learning dengan Spark MLlib
+e9b54d5 Selesai Tahap 6: Structured Streaming
+2044c05 Selesai Tahap 5: Penyimpanan NoSQL (MongoDB)
+6cde91b Selesai Tahap 4: Analitik Batch dan Varian 2
+123c697 Selesai Tahap 1-3: Ingesti HDFS, Profiling Veracity, dan ETL Parquet
